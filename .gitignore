@@ -1,0 +1,12 @@
+.github/
+.venv/
+.pytest-cache/
+__pycache__/
+tests/
+scripts/
+.venv-wsl/
+.venv-wsl2/
+.venv313/
+.pytest_cache/
+.jax_cache/
+*.log
